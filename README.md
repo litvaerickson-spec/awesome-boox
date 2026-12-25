@@ -63,6 +63,7 @@ Boox has documentation on [permitting Google Play Store](https://help.boox.com/h
 #### Alternative ebook (epub, mobi, pdf, az3) readers and annotators
 
 - [KOReader](https://github.com/koreader/koreader) is the heavyweight open source document reader for e-ink (PDF, DjVu, EPUB, FB2, CBZ…). It runs on Boox via its Android build, and has a big plugin ecosystem (a few Boox-relevant ones are listed under [Open source projects on GitHub](#open-source-projects-on-github))
+- [Yandex Books Lite](https://github.com/litvaerickson-spec/onyx-yandex-books) is an open-source native Android client for the Yandex Books (Bookmate) subscription service, built for E-Ink displays on Onyx Boox, Bigme, and Meebook (Android 4.2.2-14+). Uses ~15-20 MB RAM without WebView, supports direct E-Ink refresh, hardware page-turn buttons without volume bar, custom fonts, offline covers, and paragraph-level sync.
 #### Stylus
 
 The eink displays try to recreate familiar concepts and use electromagnetic resonanace (EMR) technology, and it's a patented technology by Wacom, which is obviously the most well-known name in graphics tablets used by creative professionals for decades. They use EMR styluses, so the e-ink displays Boox uses also can use an EMR stylus, and Boox makes and sells a few but some fan favorites worth looking at would include:
